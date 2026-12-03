@@ -7,7 +7,7 @@ Each app gets its own folder with an `index.md` (support page) and `privacy.md` 
 
 | App | Support | Privacy policy |
 |---|---|---|
-| HornToad | `/horntoad/` | `/horntoad/privacy` |
+| HornToad | moved to https://foxandram.com/horntoad/ (`horntoad/` here only redirects) | https://foxandram.com/horntoad/privacy/ |
 | Skippers Edge | `/skippersedge/` | `/skippersedge/privacy` |
 | BookRewards | `/bookrewards/` | `/bookrewards/privacy` |
 
